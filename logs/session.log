@@ -1,0 +1,126 @@
+[2025-09-20 07:55:34]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 07:55:49]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 07:58:21]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 07:58:22]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:03:03]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:03:08]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:03:11]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:03:16]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:03:20]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:03:25]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:06:42]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:06:47]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:07:22]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:07:24]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:07:29]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:07:31]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:07:36]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:11:14]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:11:19]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:11:19]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:11:20]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:11:25]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:12:10]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:12:15]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:23:39]: <9043bafb> Session destroy: 9043bafb61b8cb37cc14381e4ee2653f
+[2025-09-20 08:23:40]: <bdb3b351> Session regenerate: 9043bafb61b8cb37cc14381e4ee2653f -> bdb3b3519eae5776b7f7126fdadf0ec6
+[2025-09-20 08:25:16]: <bdb3b351> Session auth check failed for bdb3b3519eae5776b7f7126fdadf0ec6; timeslot = 2025-09-20 08:25:00
+[2025-09-20 08:25:16]: <bdb3b351> Send new auth cookie for bdb3b3519eae5776b7f7126fdadf0ec6: j1NEapUv5CQDCYKYCDbiaRv7lYC9hrgG-1758356400
+[2025-09-20 08:25:24]: <bdb3b351> Session destroy: bdb3b3519eae5776b7f7126fdadf0ec6
+[2025-09-20 08:27:17]: <bdb3b351> Session destroy: bdb3b3519eae5776b7f7126fdadf0ec6
+[2025-09-20 08:27:17]: <0411e57c> Session regenerate: bdb3b3519eae5776b7f7126fdadf0ec6 -> 0411e57cbbd27432279bb5eeb21aa3c0
+[2025-09-20 08:30:07]: <0411e57c> Session auth check failed for 0411e57cbbd27432279bb5eeb21aa3c0; timeslot = 2025-09-20 08:30:00
+[2025-09-20 08:30:07]: <0411e57c> Send new auth cookie for 0411e57cbbd27432279bb5eeb21aa3c0: k9M2vTGIfsuEEBO9EyVSl4HywaIhLIcm-1758356700
+[2025-09-20 08:31:05]: <0411e57c> Session destroy: 0411e57cbbd27432279bb5eeb21aa3c0
+[2025-09-20 08:31:08]: <0411e57c> Session destroy: 0411e57cbbd27432279bb5eeb21aa3c0
+[2025-09-20 08:31:09]: <1da5ffc5> Session regenerate: 0411e57cbbd27432279bb5eeb21aa3c0 -> 1da5ffc5ed4725e792a6c6b775ae5efa
+[2025-09-20 08:32:55]: <1da5ffc5> Session destroy: 1da5ffc5ed4725e792a6c6b775ae5efa
+[2025-09-20 08:33:02]: <1da5ffc5> Session destroy: 1da5ffc5ed4725e792a6c6b775ae5efa
+[2025-09-20 08:33:07]: <1da5ffc5> Session destroy: 1da5ffc5ed4725e792a6c6b775ae5efa
+[2025-09-20 08:34:07]: <1da5ffc5> Session destroy: 1da5ffc5ed4725e792a6c6b775ae5efa
+[2025-09-20 08:34:07]: <1285be7f> Session regenerate: 1da5ffc5ed4725e792a6c6b775ae5efa -> 1285be7ff717e1f311c193b78252b1ca
+[2025-09-20 08:34:11]: <1285be7f> Session GC (DB): remove records < 2025-09-20 08:14:11; rows = 0
+[2025-09-20 08:35:01]: <1285be7f> Session auth check failed for 1285be7ff717e1f311c193b78252b1ca; timeslot = 2025-09-20 08:35:00
+[2025-09-20 08:35:01]: <1285be7f> Send new auth cookie for 1285be7ff717e1f311c193b78252b1ca: pPjS66skRu7iMdd1jhyd6vyKYyJOwPeu-1758357000
+[2025-09-20 08:40:01]: <1285be7f> Session auth check failed for 1285be7ff717e1f311c193b78252b1ca; timeslot = 2025-09-20 08:40:00
+[2025-09-20 08:40:01]: <1285be7f> Send new auth cookie for 1285be7ff717e1f311c193b78252b1ca: pPjS66skRu7iMdd1jhyd6vyKYyJOwPeu-1758357300
+[2025-09-20 08:44:00]: <1285be7f> Session destroy: 1285be7ff717e1f311c193b78252b1ca
+[2025-09-20 08:44:02]: <1285be7f> Session destroy: 1285be7ff717e1f311c193b78252b1ca
+[2025-09-20 08:44:02]: <a5535253> Session regenerate: 1285be7ff717e1f311c193b78252b1ca -> a5535253f3b2c9085f63a0c38fed670e
+[2025-09-20 08:45:06]: <a5535253> Session auth check failed for a5535253f3b2c9085f63a0c38fed670e; timeslot = 2025-09-20 08:45:00
+[2025-09-20 08:45:06]: <a5535253> Send new auth cookie for a5535253f3b2c9085f63a0c38fed670e: SdbUuqfMOiUWyOX3O458w75CDdwS9kEp-1758357600
+[2025-09-20 08:50:37]: <a5535253> Session auth check failed for a5535253f3b2c9085f63a0c38fed670e; timeslot = 2025-09-20 08:50:00
+[2025-09-20 08:50:37]: <a5535253> Send new auth cookie for a5535253f3b2c9085f63a0c38fed670e: SdbUuqfMOiUWyOX3O458w75CDdwS9kEp-1758357900
+[2025-09-20 08:55:34]: <a5535253> Session auth check failed for a5535253f3b2c9085f63a0c38fed670e; timeslot = 2025-09-20 08:55:00
+[2025-09-20 08:55:34]: <a5535253> Send new auth cookie for a5535253f3b2c9085f63a0c38fed670e: SdbUuqfMOiUWyOX3O458w75CDdwS9kEp-1758358200
+[2025-09-20 09:00:45]: <a5535253> Session auth check failed for a5535253f3b2c9085f63a0c38fed670e; timeslot = 2025-09-20 09:00:00
+[2025-09-20 09:00:45]: <a5535253> Send new auth cookie for a5535253f3b2c9085f63a0c38fed670e: SdbUuqfMOiUWyOX3O458w75CDdwS9kEp-1758358500
+[2025-09-20 09:05:11]: <a5535253> Session destroy: a5535253f3b2c9085f63a0c38fed670e
+[2025-09-20 09:05:19]: <a5535253> Session destroy: a5535253f3b2c9085f63a0c38fed670e
+[2025-09-20 09:05:19]: <c3abb43e> Session regenerate: a5535253f3b2c9085f63a0c38fed670e -> c3abb43e480dbba6f595d1549545f37d
+[2025-09-20 09:10:02]: <c3abb43e> Session auth check failed for c3abb43e480dbba6f595d1549545f37d; timeslot = 2025-09-20 09:10:00
+[2025-09-20 09:10:02]: <c3abb43e> Send new auth cookie for c3abb43e480dbba6f595d1549545f37d: P6OG4NRVjXAY2PaGBevd6T4Guy7p2gQq-1758359100
+[2025-09-20 09:12:06]: <c3abb43e> Session destroy: c3abb43e480dbba6f595d1549545f37d
+[2025-09-20 09:12:07]: <c3abb43e> Session destroy: c3abb43e480dbba6f595d1549545f37d
+[2025-09-20 09:12:08]: <d4f91b0b> Session regenerate: c3abb43e480dbba6f595d1549545f37d -> d4f91b0be0f6e2a8d8e0b2ad21644522
+[2025-09-20 09:13:18]: <d4f91b0b> Session destroy: d4f91b0be0f6e2a8d8e0b2ad21644522
+[2025-09-20 09:13:38]: <d4f91b0b> Session destroy: d4f91b0be0f6e2a8d8e0b2ad21644522
+[2025-09-20 09:13:42]: <d4f91b0b> Session destroy: d4f91b0be0f6e2a8d8e0b2ad21644522
+[2025-09-20 09:13:48]: <d4f91b0b> Session destroy: d4f91b0be0f6e2a8d8e0b2ad21644522
+[2025-09-20 09:13:48]: <7b18d246> Session regenerate: d4f91b0be0f6e2a8d8e0b2ad21644522 -> 7b18d246c9ec27be1e74b356756c29b3
+[2025-09-20 09:15:01]: <7b18d246> Session auth check failed for 7b18d246c9ec27be1e74b356756c29b3; timeslot = 2025-09-20 09:15:00
+[2025-09-20 09:15:01]: <7b18d246> Send new auth cookie for 7b18d246c9ec27be1e74b356756c29b3: LUrM1vGnJa0Ep1eKEm2qRtwsVn2JWsDU-1758359400
+[2025-09-20 09:16:41]: <7b18d246> Session GC (DB): remove records < 2025-09-20 08:56:41; rows = 1
+[2025-09-20 09:20:59]: <7b18d246> Session auth check failed for 7b18d246c9ec27be1e74b356756c29b3; timeslot = 2025-09-20 09:20:00
+[2025-09-20 09:20:59]: <7b18d246> Send new auth cookie for 7b18d246c9ec27be1e74b356756c29b3: LUrM1vGnJa0Ep1eKEm2qRtwsVn2JWsDU-1758359700
+[2025-09-20 09:25:25]: <7b18d246> Session auth check failed for 7b18d246c9ec27be1e74b356756c29b3; timeslot = 2025-09-20 09:25:00
+[2025-09-20 09:25:25]: <7b18d246> Send new auth cookie for 7b18d246c9ec27be1e74b356756c29b3: LUrM1vGnJa0Ep1eKEm2qRtwsVn2JWsDU-1758360000
+[2025-09-20 09:30:59]: <7b18d246> Session auth check failed for 7b18d246c9ec27be1e74b356756c29b3; timeslot = 2025-09-20 09:30:00
+[2025-09-20 09:30:59]: <7b18d246> Send new auth cookie for 7b18d246c9ec27be1e74b356756c29b3: LUrM1vGnJa0Ep1eKEm2qRtwsVn2JWsDU-1758360300
+[2025-09-20 09:31:00]: <7b18d246> Session auth check failed for 7b18d246c9ec27be1e74b356756c29b3; timeslot = 2025-09-20 09:30:00
+[2025-09-20 09:31:00]: <7b18d246> Send new auth cookie for 7b18d246c9ec27be1e74b356756c29b3: LUrM1vGnJa0Ep1eKEm2qRtwsVn2JWsDU-1758360300
+[2025-09-20 09:34:18]: <7b18d246> Session destroy: 7b18d246c9ec27be1e74b356756c29b3
+[2025-09-20 09:34:20]: <7b18d246> Session destroy: 7b18d246c9ec27be1e74b356756c29b3
+[2025-09-20 09:34:20]: <a9a6ff8b> Session regenerate: 7b18d246c9ec27be1e74b356756c29b3 -> a9a6ff8bdf54830f3afe513272956415
+[2025-09-20 09:34:38]: <a9a6ff8b> Session destroy: a9a6ff8bdf54830f3afe513272956415
+[2025-09-20 09:34:41]: <a9a6ff8b> Session destroy: a9a6ff8bdf54830f3afe513272956415
+[2025-09-20 09:34:41]: <03afc42f> Session regenerate: a9a6ff8bdf54830f3afe513272956415 -> 03afc42fe50280dccfc0e4c0a4873adc
+[2025-09-20 09:35:57]: <03afc42f> Session destroy: 03afc42fe50280dccfc0e4c0a4873adc
+[2025-09-20 09:41:07]: <03afc42f> Session destroy: 03afc42fe50280dccfc0e4c0a4873adc
+[2025-09-20 09:41:08]: <8261bb60> Session regenerate: 03afc42fe50280dccfc0e4c0a4873adc -> 8261bb60dbce630296a4e427d35c1955
+[2025-09-20 09:41:18]: <8261bb60> Session destroy: 8261bb60dbce630296a4e427d35c1955
+[2025-09-20 09:43:21]: <8261bb60> Session destroy: 8261bb60dbce630296a4e427d35c1955
+[2025-09-20 09:43:21]: <566277b7> Session regenerate: 8261bb60dbce630296a4e427d35c1955 -> 566277b71dc663d6379d5526f7e91142
+[2025-09-20 09:43:41]: <566277b7> Session destroy: 566277b71dc663d6379d5526f7e91142
+[2025-09-20 09:54:24]: <566277b7> Session destroy: 566277b71dc663d6379d5526f7e91142
+[2025-09-20 09:54:32]: <566277b7> Session destroy: 566277b71dc663d6379d5526f7e91142
+[2025-09-20 09:54:33]: <29082d01> Session regenerate: 566277b71dc663d6379d5526f7e91142 -> 29082d0139c326fe9a0bedd1922e900c
+[2025-09-20 09:56:00]: <29082d01> Session auth check failed for 29082d0139c326fe9a0bedd1922e900c; timeslot = 2025-09-20 09:55:00
+[2025-09-20 09:56:00]: <29082d01> Send new auth cookie for 29082d0139c326fe9a0bedd1922e900c: CUYiAGG8Dhw4f3GdAEda8z1PRS6QMaLO-1758361800
+[2025-09-20 09:57:19]: <29082d01> Session GC (DB): remove records < 2025-09-20 09:37:19; rows = 0
+[2025-09-20 10:00:21]: <29082d01> Session auth check failed for 29082d0139c326fe9a0bedd1922e900c; timeslot = 2025-09-20 10:00:00
+[2025-09-20 10:00:21]: <29082d01> Send new auth cookie for 29082d0139c326fe9a0bedd1922e900c: CUYiAGG8Dhw4f3GdAEda8z1PRS6QMaLO-1758362100
+[2025-09-20 10:05:59]: <29082d01> Session auth check failed for 29082d0139c326fe9a0bedd1922e900c; timeslot = 2025-09-20 10:05:00
+[2025-09-20 10:05:59]: <29082d01> Send new auth cookie for 29082d0139c326fe9a0bedd1922e900c: CUYiAGG8Dhw4f3GdAEda8z1PRS6QMaLO-1758362400
+[2025-09-20 10:10:59]: <29082d01> Session auth check failed for 29082d0139c326fe9a0bedd1922e900c; timeslot = 2025-09-20 10:10:00
+[2025-09-20 10:10:59]: <29082d01> Send new auth cookie for 29082d0139c326fe9a0bedd1922e900c: CUYiAGG8Dhw4f3GdAEda8z1PRS6QMaLO-1758362700
+[2025-09-20 10:15:59]: <29082d01> Session auth check failed for 29082d0139c326fe9a0bedd1922e900c; timeslot = 2025-09-20 10:15:00
+[2025-09-20 10:15:59]: <29082d01> Send new auth cookie for 29082d0139c326fe9a0bedd1922e900c: CUYiAGG8Dhw4f3GdAEda8z1PRS6QMaLO-1758363000
+[2025-09-21 00:44:50]: <2e630ad2> Session destroy: 2e630ad2abc1468f4b1666e8303c948f
+[2025-09-21 00:44:50]: <ab270b54> Session regenerate: 2e630ad2abc1468f4b1666e8303c948f -> ab270b5416a4ca4d6580b17f01b16690
+[2025-09-21 00:45:24]: <ab270b54> Session auth check failed for ab270b5416a4ca4d6580b17f01b16690; timeslot = 2025-09-21 00:45:00
+[2025-09-21 00:45:24]: <ab270b54> Send new auth cookie for ab270b5416a4ca4d6580b17f01b16690: Y5lV12PVXLG3nLsUfRBHUPlnFVY4slCs-1758415200
+[2025-09-21 00:46:51]: <ab270b54> Session destroy: ab270b5416a4ca4d6580b17f01b16690
+[2025-09-21 00:47:58]: <ab270b54> Session destroy: ab270b5416a4ca4d6580b17f01b16690
+[2025-09-21 00:47:59]: <a43055cf> Session regenerate: ab270b5416a4ca4d6580b17f01b16690 -> a43055cfd1b51aa7413969d27a6ed7d1
+[2025-09-21 00:48:03]: <a43055cf> Session destroy: a43055cfd1b51aa7413969d27a6ed7d1
+[2025-09-21 00:48:38]: <a43055cf> Session destroy: a43055cfd1b51aa7413969d27a6ed7d1
+[2025-09-21 00:48:39]: <9be874d6> Session regenerate: a43055cfd1b51aa7413969d27a6ed7d1 -> 9be874d640fa2ec826cfcdfe20dec2e6
+[2025-09-21 00:48:39]: <9be874d6> Session GC (DB): remove records < 2025-09-21 00:28:39; rows = 1
+[2025-09-21 00:49:48]: <9be874d6> Session destroy: 9be874d640fa2ec826cfcdfe20dec2e6
+[2025-09-21 08:20:16]: <1308be3f> Session destroy: 1308be3f147240ed925954ece43b72f1
+[2025-09-21 08:20:16]: <d58c2e4d> Session regenerate: 1308be3f147240ed925954ece43b72f1 -> d58c2e4d585096f0c2a743b3b9b5f826
+[2025-09-21 08:21:30]: <d58c2e4d> Session destroy: d58c2e4d585096f0c2a743b3b9b5f826
+[2025-09-22 03:36:29]: <ea1ba6ac> Session destroy: ea1ba6ac92e45049a6ef15656ef064b9
+[2025-09-22 03:36:30]: <069eb78f> Session regenerate: ea1ba6ac92e45049a6ef15656ef064b9 -> 069eb78f4268ef287ca9248f810b5474
+[2025-09-22 03:36:32]: <069eb78f> Session GC (DB): remove records < 2025-09-22 03:16:32; rows = 4

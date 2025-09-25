@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test 163/126 Email Login</title>
+    <meta charset="utf-8">
+</head>
+<body>
+    <h1>Test 163/126 Email Login</h1>
+    <p>请使用您的 163 或 126 邮箱账户登录：</p>
+    
+    <form action="http://localhost:8080/" method="post">
+        <p>
+            <label for="username">邮箱地址:</label><br>
+            <input type="text" id="username" name="_user" placeholder="example@163.com 或 example@126.com" size="40">
+        </p>
+        <p>
+            <label for="password">密码:</label><br>
+            <input type="password" id="password" name="_pass" size="40">
+        </p>
+        <p>
+            <input type="submit" value="登录">
+        </p>
+    </form>
+    
+    <h2>注意事项：</h2>
+    <ul>
+        <li>请确保您使用的是 163 或 126 邮箱账户</li>
+        <li>密码应为您的邮箱授权码而非登录密码（对于 163/126 邮箱）</li>
+        <li>您需要在邮箱设置中开启 IMAP 服务</li>
+        <li>对于 163/126 邮箱，可能需要使用授权码而不是登录密码</li>
+    </ul>
+</body>
+</html>
